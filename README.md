@@ -3,10 +3,10 @@
 A remake of Airborne Troops: Countdown to D-Day (PSX), rebuilt in the Dead Rising: Chop Till You Drop Wii engine, using its motion controls, pointer aiming, and Wii action-shooter mechanics as the technical base.
 
 ## Github Treeview
-[https://treegit.macosxjs.com/?url=igiteam/ dead-rising-wii-airborne-troops-countdown-to-d-day-psx](https://treegit.macosxjs.com/?url=igiteam/ dead-rising-wii-airborne-troops-countdown-to-d-day-psx)
+[https://treegit.macosxjs.com/?url=igiteam/dead-rising-wii-airborne-troops-countdown-to-d-day-psx](https://treegit.macosxjs.com/?url=igiteam/dead-rising-wii-airborne-troops-countdown-to-d-day-psx)
 
 ## Github Tree Api Direct JSON
-[https://api.github.com/repos/igiteam/ dead-rising-wii-airborne-troops-countdown-to-d-day-psx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/ dead-rising-wii-airborne-troops-countdown-to-d-day-psx/git/trees/main?recursive=1)
+[https://api.github.com/repos/igiteam/dead-rising-wii-airborne-troops-countdown-to-d-day-psx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/dead-rising-wii-airborne-troops-countdown-to-d-day-psx/git/trees/main?recursive=1)
 
 ## Base Gameplay
 [![Airborne Troops: Countdown to D-Day ](https://img.youtube.com/vi/nmGFn4Z1y3o/maxresdefault.jpg)](https://ytembed.macosxjs.com/?bm1HRm40WjF5M28)
